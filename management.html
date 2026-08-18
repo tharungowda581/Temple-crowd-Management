@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Temple Crowd Booking System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Temple Crowd Booking System</h1>
+
+        <p>Book your temple visit easily</p>
+
+    </header>
+
+
+    <section class="event">
+
+        <h2>Temple Information</h2>
+
+        <div id="eventInfo"></div>
+
+    </section>
+
+
+    <section class="booking">
+
+        <h2>Book Your Visit</h2>
+
+        <form id="bookingForm">
+
+            <label>Visitor Name</label>
+
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label>Phone Number</label>
+
+            <input type="text" id="phone" placeholder="Enter phone number">
+
+            <label>Number of Visitors</label>
+
+            <input type="number" id="visitors" min="1" placeholder="Enter number">
+
+            <label>Select Date</label>
+
+            <input type="date" id="date">
+
+            <label>Select Session</label>
+
+            <select id="session">
+
+                <option value="">Select Session</option>
+
+            </select>
+
+            <button type="submit">Book Now</button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </section>
+
+
+    <section class="bookings">
+
+        <h2>Submitted Bookings</h2>
+
+        <input type="text" id="search" placeholder="Search by visitor name">
+
+        <div id="bookingList"></div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
